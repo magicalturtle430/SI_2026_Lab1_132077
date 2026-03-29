@@ -53,7 +53,10 @@ class Library {
 
     // TODO: Implement in branch feature-search-books
     public boolean searchBookByTitle(String title) {
-        return false;
+         for (Book book : books) {
+        if (book.getTitle().equalsIgnoreCase(title)) {
+            return true;
+        }
     }
 
     // TODO: Implement in branch feature-borrow-book
