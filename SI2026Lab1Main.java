@@ -92,6 +92,18 @@ class Library {
 
     // TODO: Implement in branch feature-genre-report
     public void printBooksByGenre(String genre) {
+        boolean found = false;
+
+    for (Book book : books) {
+        if (book.getGenre().equalsIgnoreCase(genre)) {
+            System.out.println(book);
+            found = true;
+        }
+    }
+
+    if (!found) {
+        System.out.println("No books found for genre: " + genre);
+    }
     }
 
     public int countAvailableBooks() {
@@ -123,5 +135,8 @@ public class SI2026Lab1Main {
         library.addBook(new Book("1984", "George Orwell", "Dystopian"));
 
         System.out.println("Library initialized.");
+        library.printBooksByGenre("Programming");
+        library.printBooksByGenre("Fantasy");
+        library.printBooksByGenre("Unknown");
     }
 }
