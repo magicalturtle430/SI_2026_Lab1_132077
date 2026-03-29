@@ -1,0 +1,250 @@
+git init
+Initialized empty Git repository in D:/git/lab1/.git/
+git remote add origin https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+git remote -v
+origin  https://github.com/magicalturtle430/SI_2026_Lab1_132077.git (fetch)
+origin  https://github.com/magicalturtle430/SI_2026_Lab1_132077.git (push)
+git config --global user.email "paloskimarko@hotmail.com"
+git config --global user.name "Marko Paloski"
+echo Marko Paloski - 132077 > README.md
+git add README.md
+git add SI2026Lab1Main.java
+git commit -m "Initial commit"
+ 2 files changed, 125 insertions(+)
+ create mode 100644 README.md
+ create mode 100644 SI2026Lab1Main.java
+git push -u origin master
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.10 KiB | 564.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+git checkout -b feature-search-books
+Switched to a new branch 'feature-search-books'
+git branch
+* feature-search-books
+  master
+git add SI2026Lab1Main.java
+warning: in the working copy of 'SI2026Lab1Main.java', LF will be replaced by CRLF the next time Git touches it
+git commit -m "Implement book search"
+[feature-search-books ea7b41b] Implement book search
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+git push -u origin feature-search-books
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 357 bytes | 357.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature-search-books' on GitHub by visiting:
+remote:      https://github.com/magicalturtle430/SI_2026_Lab1_132077/pull/new/feature-search-books
+remote:
+To https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+ * [new branch]      feature-search-books -> feature-search-books
+branch 'feature-search-books' set up to track 'origin/feature-search-books'.
+git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+git log --oneline --graph --all
+* ea7b41b (origin/feature-search-books, feature-search-books) Implement book search
+* 5f02f2b (HEAD -> master, origin/master) Initial commit
+git merge feature-search-books
+Updating 5f02f2b..ea7b41b
+Fast-forward
+ SI2026Lab1Main.java | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+git log --oneline --graph --all
+* ea7b41b (HEAD -> master, origin/feature-search-books, feature-search-books) Implement book search
+* 5f02f2b (origin/master) Initial commit
+git push origin master
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+   5f02f2b..ea7b41b  master -> master
+git checkout -b feature-borrow-book
+Switched to a new branch 'feature-borrow-book'
+git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+git checkout -b feature-genre-report
+Switched to a new branch 'feature-genre-report'
+git checkout feature-borrow-book
+Switched to branch 'feature-borrow-book'
+git add SI2026Lab1Main.java
+git commit -m "Implement borrow book"
+[feature-borrow-book f95f528] Implement borrow book
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+git add SI2026Lab1Main.java
+git commit -m "Update borrow message on master"
+[master c9419ee] Update borrow message on master
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+git checkout feature-genre-report
+Switched to branch 'feature-genre-report'
+git add SI2026Lab1Main.java
+git commit -m "Implement genre report"
+[feature-genre-report 2b900b9] Implement genre report
+ 1 file changed, 15 insertions(+)
+git checkout feature-borrow-book
+Switched to branch 'feature-borrow-book'
+git push -u origin feature-borrow-book
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 410 bytes | 205.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature-borrow-book' on GitHub by visiting:
+remote:      https://github.com/magicalturtle430/SI_2026_Lab1_132077/pull/new/feature-borrow-book
+remote:
+To https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+ * [new branch]      feature-borrow-book -> feature-borrow-book
+branch 'feature-borrow-book' set up to track 'origin/feature-borrow-book'.
+git checkout feature-genre-report
+Switched to branch 'feature-genre-report'
+git push -u origin feature-genre-report
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 531 bytes | 531.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature-genre-report' on GitHub by visiting:
+remote:      https://github.com/magicalturtle430/SI_2026_Lab1_132077/pull/new/feature-genre-report
+remote:
+To https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+ * [new branch]      feature-genre-report -> feature-genre-report
+branch 'feature-genre-report' set up to track 'origin/feature-genre-report'.
+git checkout feature-borrow-book
+Switched to branch 'feature-borrow-book'
+Your branch is up to date with 'origin/feature-borrow-book'.
+git merge master
+Auto-merging SI2026Lab1Main.java
+CONFLICT (content): Merge conflict in SI2026Lab1Main.java
+Automatic merge failed; fix conflicts and then commit the result.
+git add SI2026Lab1Main.java
+git commit -m "Resolve merge conflict"
+[feature-borrow-book ab58d69] Resolve merge conflict
+Vo kodot go izbrisav edniot del, borrowed successfully go ostaviv
+git status
+On branch feature-borrow-book
+Your branch is ahead of 'origin/feature-borrow-book' by 2 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+git checkout master
+Switched to branch 'master'
+Your branch is ahead of 'origin/master' by 1 commit.
+  (use "git push" to publish your local commits)git merge feature-genre-report
+Auto-merging SI2026Lab1Main.java
+Merge made by the 'ort' strategy.
+ SI2026Lab1Main.java | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+Spojuvanjeto e Recursive merge, bidejki ima commits na dvete granki
+git merge feature-borrow-book
+Auto-merging SI2026Lab1Main.java
+CONFLICT (content): Merge conflict in SI2026Lab1Main.java
+Automatic merge failed; fix conflicts and then commit the result.
+Racno go srediv konfliktot i zacuvav
+git add SI2026Lab1Main.java
+git commit -m "Resolve merge conflict for borrow book"
+[master deacba7] Resolve merge conflict for borrow book
+git branch
+  feature-borrow-book
+  feature-genre-report
+  feature-search-books
+* master
+git push origin master
+Enumerating objects: 18, done.
+Counting objects: 100% (18/18), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (12/12), done.
+Writing objects: 100% (12/12), 1.43 KiB | 487.00 KiB/s, done.
+Total 12 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (4/4), completed with 2 local objects.
+To https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+   ea7b41b..deacba7  master -> master
+git log --oneline --graph --all > logs.txt
+git add logs.txt
+git commit -m "Final commit"
+[master 6ff7faa] Final commit
+ 1 file changed, 15 insertions(+)
+ create mode 100644 logs.txt
+git push origin master
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 546 bytes | 546.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/magicalturtle430/SI_2026_Lab1_132077.git
+   deacba7..6ff7faa  master -> master
+git clone https://github.com/magicalturtle430/SI_2026_Lab1_203043.git
+Cloning into 'SI_2026_Lab1_203043'...
+remote: Enumerating objects: 32, done.
+remote: Counting objects: 100% (11/11), done.
+remote: Compressing objects: 100% (8/8), done.
+remote: Total 32 (delta 8), reused 3 (delta 3), pack-reused 21 (from 1)
+Receiving objects: 100% (32/32), 4.99 KiB | 1022.00 KiB/s, done.
+Resolving deltas: 100% (10/10), done.
+cd SI_2026_Lab1_203043
+git checkout master
+Already on 'master'
+Your branch is up to date with 'origin/master'.
+git pull origin master
+From https://github.com/magicalturtle430/SI_2026_Lab1_203043
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+git checkout -b 132077-library-update
+Switched to a new branch '132077-library-update'
+git branch
+* 132077-library-update
+  master
+notepad 132077.txt
+git commit -m "Add INDEX file"
+[132077-library-update 44881a8] Add INDEX file
+ 1 file changed, 2 insertions(+)
+ create mode 100644 132077.txt
+notepad SI2026Lab1Main.java
+git add SI2026Lab1Main.java
+git commit -m "Update Java file with comment"
+[132077-library-update daa740c] Update Java file with comment
+ 1 file changed, 1 insertion(+)
+git add .
+git commit -m "Add fork contribution"
+On branch 132077-library-update
+nothing to commit, working tree clean
+git branch
+* 132077-library-update
+  master
+git push -u origin 132077-library-update
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 714 bytes | 357.00 KiB/s, done.
+Total 6 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 1 local object.
+remote:
+remote: Create a pull request for '132077-library-update' on GitHub by visiting:
+remote:      https://github.com/magicalturtle430/SI_2026_Lab1_203043/pull/new/132077-library-update
+remote:
+To https://github.com/magicalturtle430/SI_2026_Lab1_203043.git
+ * [new branch]      132077-library-update -> 132077-library-update
+branch '132077-library-update' set up to track 'origin/132077-library-update'.
+
+
