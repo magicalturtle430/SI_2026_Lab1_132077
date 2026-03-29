@@ -1,0 +1,15 @@
+*   deacba7 Resolve merge conflict for borrow book
+|\  
+| *   ab58d69 Resolve merge conflict
+| |\  
+| * | f95f528 Implement borrow book
+* | |   55ff575 Merge branch 'feature-genre-report'
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 2b900b9 Implement genre report
+| |/  
+* / c9419ee Update borrow message on master
+|/  
+* ea7b41b Implement book search
+* 5f02f2b Initial commit
